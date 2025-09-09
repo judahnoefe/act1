@@ -1,0 +1,69 @@
+<h1 style="text-align: center; color: red">{{name}}</h1>
+<hr><h2>{{title1}}</h2><hr>
+<table>
+  <tr>
+    <th style="width:200px; text-align: left;">Age</th>
+    <td>{{age}}</td>
+  </tr>
+  <tr>
+    <th style="width:200px; text-align: left;">Gender</th>
+    <td>{{gender}}</td>
+  </tr>
+  <tr>
+    <th style="width:200px; text-align: left;">Date of Birth</th>
+    <td>{{dateOfBirth}}</td>
+  </tr>
+  <tr>
+    <th style="width:200px; text-align: left;">Place of Birth</th>
+    <td>{{placeOfBirth}}</td>
+  </tr>
+  <tr>
+    <th style="width:200px; text-align: left;">Contact No.</th>
+    <td>{{contactNumber}}</td>
+  </tr>
+  <tr>
+    <th style="width:200px; text-align: left;">Address</th>
+    <td>{{address}}</td>
+  </tr>
+</table>
+
+<br>
+<h2>{{title2}}</h2>
+<hr>
+<table>
+  <tr>
+    <th style="width:200px; text-align: left;">College</th>
+    <td [innerHTML]="college"></td>
+  </tr>
+  <tr>
+    <th style="width:200px; text-align: left;">High School</th>
+    <td [innerHTML]="seniorHighSchool + '<br><br>' + juniorHighSchool"></td>
+  </tr>
+  <tr>
+    <th style="width:200px; text-align: left;">Elementary</th>
+    <td [innerHTML]="elementary"></td>
+  </tr>
+</table>
+
+<br>
+<h2>{{title3}}</h2>
+<hr>
+<table>
+  <tr>
+    <th style="width:200px; text-align: left;">Champion</th>
+    <td [innerHTML]="englishQuiz"></td>
+  </tr>
+  <tr>
+    <th style="width:200px; text-align: left;">Second Runner-Up</th>
+    <td [innerHTML]="choir"></td>
+  </tr>
+  <tr>
+    <th style="width:200px; text-align: left;">Second Runner-Up</th>
+    <td [innerHTML]="scienceQuiz"></td>
+  </tr>
+</table>
+
+<br>
+<h2>{{title4}}</h2>
+<hr>
+<td>{{talents}}</td>
